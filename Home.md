@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owner: Skylar Soon, Jack Armstrong_ | Last updated: 2026-01-09 | _Status: Draft_
 
 # Start Here
 This wiki is the **single source of truth** for the project. Keep this Home page current; everything else hangs off it.
