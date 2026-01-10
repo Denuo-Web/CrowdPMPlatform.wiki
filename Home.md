@@ -1,4 +1,4 @@
-_Owner: Skylar Soon, Jack Armstrong_ | Last updated: 2026-01-09 | _Status: Draft_
+_Owner(s): Skylar Soon, Jack Armstrong_ | Last updated: 2026-01-09 | _Status: Draft_
 
 # Start Here
 This wiki is the **single source of truth** for the project. Keep this Home page current; everything else hangs off it.
@@ -20,7 +20,7 @@ This wiki is the **single source of truth** for the project. Keep this Home page
   </tr>
 </table>
 
-## REQUIRED: Must-have wiki pages (if applicable to your project)
+## REQUIRED: Must-have wiki pages
 - [Project Overview & Goals](<Project Overview & Goals>)
   - A one-page summary of the problem, who benefits, and what “success” looks like (a short demo checklist works well). This anchors the team and gives graders a clear lens for evaluation.
 - [Team Standards for Development](<Team Standards for Development>)
@@ -44,29 +44,12 @@ This wiki is the **single source of truth** for the project. Keep this Home page
 - [Handoff, Reflection, and Future Work](<Handoff, Reflection, and Future Work>)
   - Limits of the current build, “if we had two more weeks,” and tips for the next team. Shows thoughtful reflection and sets up continuity.
 
-## Recommended pages (choose 3 or more)
-- [Your Choice – whatever makes sense for your project.](<Your Choice – whatever makes sense for your project.>)
-- [Assumptions, Dependencies, Constraints](<Assumptions, Dependencies, Constraints>)
-- [Risk Register & Mitigations](<Risk Register & Mitigations>)
-- [Data, Security, and Ethics](<Data, Security, and Ethics>) – What data you collect, how you protect it, and any ethical risks or mitigations.
+## Recommended pages
 - [Architecture Decision Records (ADRs)](<Architecture Decision Records (ADRs)>) – short, dated decisions with context.
-- [API Spec](<API Spec>) – endpoints/contracts, example requests/responses.
-- [Data Model & Schemas](<Data Model & Schemas>) – ERD, migrations strategy, seed data.
-- [UI / UX](<UI - UX>) – wireframes, component library, accessibility checklist.
-- [Observability](<Observability>) – logging, metrics, tracing; what to check first when things break.
-- [Security & Privacy](<Security & Privacy>) – threat model, secrets handling, authZ/authN, data retention.
 - [Meeting Notes & Decisions Log](<Meeting Notes & Decisions Log>) – quick summaries and action items.
 - [Demo Scripts](<Demo Scripts>) – step-by-step flows for sprint demos & final presentation.
 - [Deployment Guide](<Deployment Guide>) – prod/staging setup, environment variables, provisioning steps.
-- [User Guide](<User Guide>) – user guide and walkthrough.
-- [How it Works](<How it Works>) – Details on the ideas behind the code.
-- [Ethics, Accessibility, & Inclusive Design](<Ethics, Accessibility, & Inclusive Design>) – risks, mitigations, checklists.
 - [GenAI Usage Log & Citations](<GenAI Usage Log & Citations>) – how AI was used, prompts/summaries, attributions (matches course policy).
-- [Handoff & Future Work](<Handoff & Future Work>) – known gaps, next steps, wishlist, lessons learned.
-- [Licenses & Credits](<Licenses & Credits>) – third-party deps, licenses, attributions.
-- [Glossary](<Glossary>) – project-specific terms and abbreviations.
-- [Release Notes / Changelog](<Release Notes - Changelog>) – human-readable highlights per release.
-- [FAQ](<FAQ>) – The beginnings of a knowledge base.
 
 ## Demo checklist (definition of success)
 - [ ] TBD
