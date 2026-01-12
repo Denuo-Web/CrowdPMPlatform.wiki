@@ -2,10 +2,10 @@ _Owner: Skylar Soon | Last updated: 2026-01-12 | Status: Initial Draft_
 
 # Requirements & Scope
 
-> Your key project requirements in condensed form. Include any important user stories, features or detailed specifications, metrics (e.g., responsiveness, reliability, projected number of users), project risks, plus links to important resources (Requirements Doc). Keeps the project feasible and ties testing back to intent.
-
 ## Condensed requirements
 ### Functional requirements
+See our [requirements document](https://docs.google.com/document/d/1i0fjx2_IagNerPkSPpG9JzbErKNKuu0caAm-F-koBTo/edit?usp=sharing) for more information.
+
 1. Participating sensor nodes shall submit PM2.5 and location readings at regular intervals. 
 2. The system shall organize and summarize these readings, then present them on an interactive map with a time control. 
 3. Users shall be able to view present conditions and recent history and compare areas of interest. 
