@@ -1,8 +1,9 @@
-_Owner: Skylar | Last updated: 2026-01-12 | Status: Initial Draft_
+_Owner: Skylar Soon | Last updated: 2026-01-12 | Status: Initial Draft_
 
 # System Design (with diagrams)
 
 ## Big picture
+See our [requirements document](https://docs.google.com/document/d/1i0fjx2_IagNerPkSPpG9JzbErKNKuu0caAm-F-koBTo/edit?usp=sharing) and our [deepwiki](https://deepwiki.com/Denuo-Web/CrowdPMPlatform) for more information.
 ### Components
 - Client/UI: React SPA
 - API/service(s): Firebase Functions including ingestGateway for device data ingestion, crowdpmApi REST API for user operations, and supporting services like IngestService, DevicesService, and MeasurementsService
