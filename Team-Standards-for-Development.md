@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owner: Skylar Soon | Last updated: 2026-01-11 | Status: Initial Draft_
 
 # Team Standards for Development
 
@@ -11,23 +11,31 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
   - CI/CD – policy and pipeline overview, who builds what and when, what runs where.
 
 ## Team Communication Standards (461 policy summary)
-- Primary channel: TBD
-- Response expectations: TBD
-- Meeting cadence: TBD
-- Decision capture: [Decision Log (short design notes)](<Decision Log (short design notes)>) and/or [Architecture Decision Records (ADRs)](<Architecture Decision Records (ADRs)>)
+- Primary channel: Discord
+- Response expectations: 48 hours
+- Meeting cadence: Weekly check-ins
+- Decision capture: Decision Log (short design notes)
 
 ## Coding Standards
-- Languages & style guides: TBD
-- Formatting: TBD
-- Linting: TBD
-- Commenting & documentation: TBD
-- Static analysis: TBD
+- Languages & style guides: 
+  - React + Typescript
+  - Python 3.12
+  - Node.js 24.x
+  - pnpm 10.x
+  - Firebase CLI
+  - Google Cloud CLI
+  - Git (2.34+)
+  - Java JDK 25 (required by Firebase emulators) 
+- Linting: Run before push (eslint)(pnpm lint)
+- Commenting & documentation: GitHub will be the repository for all product documentation.
 
 ## Testing Plan & How to Run Tests
 ### What we test
-- Unit tests: TBD
-- Integration tests: TBD
-- Manual checks / smoke tests: TBD
+
+- Workspace tests: pnpm -r test 
+- Manual checks: 
+ - We verify everything is running manually every time we start the stack.
+ - Optional ingest pipeline smoke test (See docs)
 
 ### Test data
 - Seed data strategy: TBD
@@ -36,20 +44,20 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 
 ### How to run tests
 ```bash
-# unit
-TBD
+# All workspace tests
+pnpm -r test
 
-# integration
-TBD
+# Static analysis
+pnpm lint
 
-# full suite
-TBD
+# Build TypeScript outputs (catches compile errors)
+pnpm -r build
 ```
+Add Vitest suites in `functions/` and `frontend/` as new behavior is introduced.
 
 ## Branching & Release
-- Branch model (e.g., trunk-based or GitFlow): TBD
-- Branch naming: TBD
-- Versioning/tagging: TBD
+- Branch model: feature branches → PR → review → protected main.
+- Branch naming: Name centered around what feature is.
 - Release checklist:
   - [ ] Build
   - [ ] Lint/format
@@ -58,14 +66,16 @@ TBD
   - [ ] Release notes updated
 
 ## Coding Review
-- PR required: TBD
+- PR required: Yes
 - Required approvals: TBD
 - Review checklist: correctness, tests, security, maintainability
 - When pair-programming is used: TBD
 
 ## CI/CD
-- Pipeline triggers: TBD
-- Stages: build → lint → test → package → deploy (if any)
-- Environments: dev/staging/prod (if any)
-- Ownership: TBD
+- Pipeline triggers: 
+ - Lint (pull request on Main)
+ - Deploy Demo Firebase (push on Main)
+- Stages: build → lint → test → package → deploy
+- Environments: dev -> demo -> prod
+- Ownership: Jaron
 
