@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owner: Skylar Soon | Last updated: 2026-01-12 | Status: Initial Draft_
 
 # Requirements & Scope
 
@@ -43,5 +43,5 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 
 
 ## Project risks (high-level)
-- Risk: User data security
+- Risk: User data security (see docs)
 
