@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owner: Jack Armstrong | Last updated: 2026-01-12 | Status: Initial Draft_
 
 # Meeting Notes & Decisions Log
 
@@ -12,3 +12,9 @@ Quick summaries and action items; link decisions to Decision Log/ADRs rather tha
 - **Decisions:** link to [Decision Log (short design notes)](<Decision Log (short design notes)>) / [Architecture Decision Records (ADRs)](<Architecture Decision Records (ADRs)>)
 - **Action items:** TBD
 
+### Entries
+- **Date:** 2026-01-11
+- **Attendees:** Jack, Mark, and Skylar
+- **Agenda:** Sprint #1 Planning Meeting
+- **Decisions:** [[Decision Log (short design notes)#DEC-0002|Decision #2]]
+- **Action items:** Complete and submit Development Plan and Sprint Planning Meeting #1 documents by 01-12.

@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owner: Jack Armstrong | Last updated: 2026-01-12 | Status: Initial Draft_
 
 # GenAI Usage Log & Citations
 
