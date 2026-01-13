@@ -16,5 +16,5 @@ Quick summaries and action items; link decisions to Decision Log/ADRs rather tha
 - **Date:** 2026-01-11
 - **Attendees:** Jack, Mark, and Skylar
 - **Agenda:** Sprint #1 Planning Meeting
-- **Decisions:** [[Decision Log (short design notes)#DEC-0002|Decision #2]]
+- **Decisions:** [Decision #2](<Decision Log (short design notes)#DEC-0002>)
 - **Action items:** Complete and submit Development Plan and Sprint Planning Meeting #1 documents by 01-12.
