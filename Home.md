@@ -1,7 +1,7 @@
-_Owner(s): Skylar Soon, Jack Armstrong_ | Last updated: 2026-01-09 | _Status: Draft_
+_Owner(s): Skylar Soon, Jack Armstrong_ | Last updated: 2026-01-12 | _Status: Draft_
 
 # Start Here
-This wiki is the **single source of truth** for the project. Keep this Home page current; everything else hangs off it.
+This wiki is the **single source of truth** for the CrowdPM Platform project.
 <table>
   <tr>
     <td>
