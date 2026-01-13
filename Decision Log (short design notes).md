@@ -1,8 +1,8 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owner: Jack Armstrong | Last updated: 2026-01-12 | Status: Initial Draft_
 
 # Decision Log (short design notes)
 
-> Small entries with: the question, options, the choice, and why (date + owner). Prevents re-hashing old debates and shows your reasoning to graders.
+> Small entries with: the question, options, the choice, and why (date + owner).
 
 ## Decision entries
 Use short entries so decisions are easy to audit and do not require re-hashing.
@@ -17,11 +17,10 @@ Use short entries so decisions are easy to audit and do not require re-hashing.
 - **Consequences:** TBD
 
 ### Entries
-- **Date:** 2026-01-09
-  - **Owner:** TBD
+- **Date:** 2026-01-12
+  - **Owner:** Jack Armstrong
   - **Question:** How will we structure docs (wiki vs repo docs)?
   - **Options considered:** A) Wiki only, B) Repo `/docs` only, C) Hybrid
-  - **Decision:** TBD
-  - **Why:** TBD
-  - **Consequences:** TBD
-
+  - **Decision:** C) Hybrid
+  - **Why:** The wiki will contain the truth for the whole project while `/docs` will contain development and deployment information.
+  - **Consequences:** Potential fragmented knowledge across the project.
