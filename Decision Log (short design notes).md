@@ -42,3 +42,12 @@ Use short entries so decisions are easy to audit and do not require re-hashing.
   - Assigned D to Jaron Rosenau
 - **Why:** Chosen by team members.
 - **Consequences:** TBD
+
+### DEC-0003
+- **Date:** 2026-01-28
+- **Owner:** Jack Armstrong
+- **Question:** Who will do the Progress Report #3 presentation?
+- **Options considered:** Each member considered who has not done one yet.
+- **Decision:** Jaron will do the presentation 
+- **Why:** N/A
+- **Consequences:** N/A
