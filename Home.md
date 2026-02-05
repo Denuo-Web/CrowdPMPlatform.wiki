@@ -26,8 +26,13 @@ This wiki is the **single source of truth** for the CrowdPM Platform project.
   - For each milestone: what’s new, how to try it, and known issues. 
 - [Handoff, Reflection, and Future Work](<Handoff, Reflection, and Future Work>)
   - Limits of the current build as well as where future developers can start working on the project.
-- [Architecture Decision Records (ADRs)](<Architecture Decision Records (ADRs)>) – short, dated decisions with context.
-- [Meeting Notes & Decisions Log](<Meeting Notes & Decisions Log>) – quick summaries and action items.
-- [Demo Scripts](<Demo Scripts>) – step-by-step flows for sprint demos & final presentation.
-- [Deployment Guide](<Deployment Guide>) – prod/staging setup, environment variables, provisioning steps.
-- [GenAI Usage Log & Citations](<GenAI Usage Log & Citations>) – how AI was used, prompts/summaries, attributions (matches course policy).
+- [Architecture Decision Records (ADRs)](<Architecture Decision Records (ADRs)>) 
+  - short, dated decisions with context.
+- [Meeting Notes & Decisions Log](<Meeting Notes & Decisions Log>) 
+  - quick summaries and action items.
+- [Demo Scripts](<Demo Scripts>) 
+  - step-by-step flows for sprint demos & final presentation.
+- [Deployment Guide](<Deployment Guide>) 
+  - prod/staging setup, environment variables, provisioning steps.
+- [GenAI Usage Log & Citations](<GenAI Usage Log & Citations>) 
+  - how AI was used, prompts/summaries, attributions (matches course policy).
