@@ -51,3 +51,12 @@ Use short entries so decisions are easy to audit and do not require re-hashing.
 - **Decision:** Jaron will do the presentation 
 - **Why:** N/A
 - **Consequences:** N/A
+
+### DEC-0004
+- **Date:** 2026-02-04
+- **Owner:** Jaron Rosenau
+- **Question:** How should the home page of the wiki be setup?
+- **Options considered:** A) Mimic external wiki home page structure B) Only necessary information.
+- **Decision:** B
+- **Why:** Simplicity, does not need to be complex.
+- **Consequences:** TBD
