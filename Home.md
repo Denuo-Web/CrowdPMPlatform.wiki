@@ -5,8 +5,8 @@ _Owner(s): Skylar Soon, Jack Armstrong_ | Last updated: 2026-02-10 | _Status: Dr
     src="https://developers.google.com/static/codelabs/maps-platform/maps-deck-gl/img/d01802e265548be1.png"
     alt="Representative geospatial visualization (deck.gl on Google Maps)"
     width="900"
-  />
-*Source: Google Developers — “Maps Platform: deck.gl” codelab image. Representative Data. Accessed 2026-02-10.*
+  /><br>
+*Source: Google Developers — “Maps Platform: deck.gl” codelab image. Representative Map. Accessed 2026-02-10.*
 </p>
 
 CrowdPM Platform is a **crowd-sourced PM2.5 air-quality monitoring stack** that securely ingests hyper-local sensor readings and presents them as an interactive, time-navigable **3D WebGL map**.
@@ -82,7 +82,7 @@ CrowdPM Platform addresses this by:
     src="https://learn.kaiterra.com/hs-fs/hubfs/Particulate%20Matter%20Sizes%20%282%29.png?name=Particulate+Matter+Sizes+%282%29.png&width=1100"
     alt="Particulate matter sizes (PM10 vs PM2.5)"
     width="700"
-  />
+  /><br>
 *Source: Kaiterra (Air Academy) — “A Guide to Understanding Particulate Matter (PM)” image: “Particulate Matter Sizes.” Accessed 2026-02-10.*
 </p>
 
