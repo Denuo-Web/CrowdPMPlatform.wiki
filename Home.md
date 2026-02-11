@@ -11,11 +11,8 @@ _Owner(s): Skylar Soon, Jack Armstrong_ | Last updated: 2026-02-10 | _Status: Dr
 
 CrowdPM Platform is a **crowd-sourced PM2.5 air-quality monitoring stack** that securely ingests hyper-local sensor readings and presents them as an interactive, time-navigable **3D WebGL map**.
 
-**Quick links**
-- Repository: https://github.com/Denuo-Web/CrowdPMPlatform
 - Start with: [Project Overview & Goals](<Project Overview & Goals>) → [Requirements & Scope](<Requirements & Scope>) → [System Design (with diagrams)](<System Design (with diagrams)>)
 - Local setup: [Developer Setup & Project Conventions](<Developer Setup & Project Conventions>)
-- Demo readiness: [Release Plan & Notes (milestones - demos)](<Release Plan & Notes (milestones - demos)>) + [Demo Scripts](<Demo Scripts>)
 
 1. [What is CrowdPM Platform?](#what-is-crowdpm-platform)
 2. [What is CrowdPM Platform for?](#what-is-crowdpm-platform-for)
@@ -159,13 +156,6 @@ Choose the path that matches your role.
    - `pnpm -r build`
    - `pnpm lint`
    - `pnpm -r test`
-
-### I am preparing for a milestone demo
-1. Milestone targets and “how to try it”: [Release Plan & Notes (milestones - demos)](<Release Plan & Notes (milestones - demos)>)
-2. Step-by-step acceptance flow: [Demo Scripts](<Demo Scripts>)
-3. Capture decisions and tradeoffs:
-   - [Decision Log (short design notes)](<Decision Log (short design notes)>)
-   - [Architecture Decision Records (ADRs)](<Architecture Decision Records (ADRs)>)
 
 ---
 
