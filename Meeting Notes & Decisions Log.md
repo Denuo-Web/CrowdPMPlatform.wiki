@@ -43,3 +43,11 @@ Quick summaries and action items; link decisions to Decision Log/ADRs rather tha
 - **Decisions:** [Decision #5](<Decision Log (short design notes)#DEC-0005>)
 - **Action items:** Plan out the progress report 2 slide show and get everything ready for Skylar to record tomorrow night. Everyone fill out their
 respective slide information by 7 pm tomorrow night and make sure to complete the performance evaluation survey. Started sketching out Sprint Planning Meeting 3.
+
+####
+
+- **Date:** 2026-02-25
+- **Attendees:** Jack, Jaron, and Skylar
+- **Agenda:** Weekly Standup Check-in
+- **Decisions:** N/A
+- **Action items:** Weekly check-in as we're starting sprint 3 now. Everyone went over tasks that needed to be completed this sprint. Talked about the upcoming project alpha demo and presentation due on March 9th. Decided to wait until next week's meeting to distribute work so we can have Mark Sparhawk present. Everyone make sure to post in the discussion board tomorrow and Sunday.
