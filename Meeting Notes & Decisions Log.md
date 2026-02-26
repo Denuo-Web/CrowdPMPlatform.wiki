@@ -34,3 +34,12 @@ Quick summaries and action items; link decisions to Decision Log/ADRs rather tha
 - **Agenda:** Weekly Standup Check-in
 - **Decisions:** [Decision #4](<Decision Log (short design notes)#DEC-0004>)
 - **Action items:** Everybody continue to work on tickets and post to the Standup discussion on Canvas this week. Also start thinking about the design activity due on the 9th.
+
+####
+
+- **Date:** 2026-02-18
+- **Attendees:** Jack, Jaron, and Skylar
+- **Agenda:** Weekly Standup Check-in
+- **Decisions:** [Decision #5](<Decision Log (short design notes)#DEC-0005>)
+- **Action items:** Plan out the progress report 2 slide show and get everything ready for Skylar to record tomorrow night. Everyone fill out their
+respective slide information by 7 pm tomorrow night and make sure to complete the performance evaluation survey. Started sketching out Sprint Planning Meeting 3.

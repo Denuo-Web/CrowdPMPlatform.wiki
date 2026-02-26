@@ -60,3 +60,12 @@ Use short entries so decisions are easy to audit and do not require re-hashing.
 - **Decision:** B
 - **Why:** Simplicity, does not need to be complex.
 - **Consequences:** TBD
+
+### DEC-0005
+- **Date:** 2026-02-18
+- **Owner:** Platform Team
+- **Question:** Who should present progress report 2?
+- **Options considered:** A) Whoever hasn't done a progress report yet
+- **Decision:** A) Skylar Soon
+- **Why:** Next member up to do progress report presentation
+- **Consequences:** TBD
