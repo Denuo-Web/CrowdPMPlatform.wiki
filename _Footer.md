@@ -11,4 +11,3 @@ Single sources of truth (links only)
 
 Other links
 - Repo: https://github.com/Denuo-Web/CrowdPMPlatform
-- Contact: [Jaron's Email](rosenauj@oregonstate.edu)
