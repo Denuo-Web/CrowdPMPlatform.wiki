@@ -1,6 +1,6 @@
 # Navigation
 
-### [User Guide PDF](blob:https://github.com/dcc0c552-5836-4d24-8108-0c750e41f0f6)
+### [User Guide PDF](https://github.com/Denuo-Web/CrowdPMPlatform/blob/ceec1e84fbf31c55cca8a16fd6bba10f155c17d5/docs/CrowdPMPlatform_UserGuide.pdf)
 
 ## Start Here
 - [Home](<Home>)
