@@ -2,11 +2,11 @@ _Owner(s): Skylar Soon, Jack Armstrong_ | Last updated: 2026-02-10 | _Status: Dr
 
 <p align="center">
   <img
-    src="https://developers.google.com/static/codelabs/maps-platform/maps-deck-gl/img/d01802e265548be1.png"
-    alt="Representative geospatial visualization (deck.gl on Google Maps)"
+    src="https://raw.githubusercontent.com/Denuo-Web/CrowdPMPlatform/refs/heads/main/docs/CrowdPMPlatform.png"
+    alt="Geospatial visualization (deck.gl on Google Maps)"
     width="900"
   /><br>
-*Source: Google Developers — “Maps Platform: deck.gl” codelab image. Representative Map. Accessed 2026-02-10.*
+*Source: CrowdPM Platform — Image of a single data point. Map of Hardware Node. Accessed 2026-03-08.*
 </p>
 
 CrowdPM Platform is a **crowd-sourced PM2.5 air-quality monitoring stack** that securely ingests hyper-local sensor readings and presents them as an interactive, time-navigable **3D WebGL map**.
