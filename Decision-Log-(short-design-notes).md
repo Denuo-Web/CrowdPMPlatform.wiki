@@ -1,4 +1,4 @@
-_Owner: Jack Armstrong | Last updated: 2026-01-12 | Status: Initial Draft_
+_Owner: Jack Armstrong | Last updated: 2026-01-12 | Status: Production_
 
 # Decision Log (short design notes)
 
