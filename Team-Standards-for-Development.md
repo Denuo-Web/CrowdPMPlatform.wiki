@@ -1,73 +1,112 @@
-_Owner: Skylar Soon | Last updated: 2026-01-11 | Status: Initial Draft_
+Owner(s): CrowdPM team | Last updated: 2026-03-08 | Status: Updated draft
 
 # Team Standards for Development
 
-## Team Communication Standards (461 policy summary)
-- Primary channel: Discord
-- Response expectations: 48 hours
-- Meeting cadence: Weekly check-ins
-- Decision capture: Decision Log (short design notes)
+## Purpose
 
-## Coding Standards
-- Languages & style guides: 
-  - React + Typescript
-  - Python 3.12
-  - Node.js 24.x
-  - pnpm 10.x
-  - Firebase CLI
-  - Google Cloud CLI
-  - Git (2.34+)
-  - Java JDK 25 (required by Firebase emulators) 
-- Linting: Run before push (eslint)(pnpm lint)
-- Commenting & documentation: GitHub will be the repository for all product documentation.
+This page captures the minimum engineering standards contributors should follow when working on CrowdPM Platform.
 
-## Testing Plan & How to Run Tests
-### What we test
+## 1. Development environment standards
 
-- Workspace tests: pnpm -r test 
-- Manual checks: 
-  - We verify everything is running manually every time we start the stack.
-  - Optional ingest pipeline smoke test (See docs)
+- Use the documented toolchain versions as closely as practical.
+- Use the emulator-first workflow for normal feature work.
+- Keep local secrets out of version control.
+- Do not use the local/demo Firebase alias as a real deployment target.
 
-### Test data
-- Seed data strategy: TBD
-- Fixtures strategy: TBD
-- Sensitive data policy: TBD
+## 2. Branch and change standards
 
-### How to run tests
+- Make changes in reviewable increments.
+- Keep infrastructure/config changes visible in the pull request description.
+- When route names, claims, or env vars change, update docs in the same change set.
+
+## 3. Verification standards before pushing
+
+At minimum, run:
+
 ```bash
-# All workspace tests
-pnpm -r test
-
-# Static analysis
 pnpm lint
-
-# Build TypeScript outputs (catches compile errors)
 pnpm -r build
 ```
-Add Vitest suites in `functions/` and `frontend/` as new behavior is introduced.
 
-## Branching & Release
-- Branch model: feature branches → PR → review → protected main.
-- Branch naming: Name centered around what feature is.
-- Release checklist:
-  - [ ] Build
-  - [ ] Lint/format
-  - [ ] Test suite
-  - [ ] Demo script updated
-  - [ ] Release notes updated
+Also run targeted tests when changing backend logic, frontend rendering behavior, or auth/pairing code.
 
-## Coding Review
-- PR required: Yes
-- Required approvals: TBD
-- Review checklist: correctness, tests, security, maintainability
-- When pair-programming is used: TBD
+If ingest behavior changes, also run the smoke test.
 
-## CI/CD
-- Pipeline triggers: 
-  - Lint (pull request on Main)
-  - Deploy Demo Firebase (push on Main)
-- Stages: build → lint → test → package → deploy
-- Environments: dev -> demo -> prod
-- Ownership: Jaron
+## 4. Smoke-test standard
 
+The local smoke test is a primary regression check, not merely a presentation gimmick.
+
+Contributors changing any of the following should run it:
+
+- pairing flow;
+- token or DPoP validation;
+- ingest gateway;
+- batch processor;
+- map rendering path;
+- dashboard smoke-test UI.
+
+## 5. Documentation standards
+
+Documentation is part of the deliverable.
+
+When behavior changes, update the relevant layers:
+
+1. source implementation;
+2. README or `/docs` runbook;
+3. wiki page(s).
+
+Required especially for changes to:
+
+- env variables;
+- setup prerequisites;
+- route families;
+- role terminology;
+- deployment process;
+- demo flow.
+
+## 6. Role terminology standard
+
+Use the real role names consistently:
+
+- guest
+- authenticated user / device owner
+- moderator
+- super admin
+
+Avoid replacing this with vague wording that hides actual permission boundaries.
+
+## 7. Security and secret-handling standard
+
+Never commit:
+
+- `.env.local`
+- `.secret.local`
+- private keys
+- downloaded service-account JSON files
+
+Treat project targeting, secrets, and deployment context as deliberate release steps, not routine development defaults.
+
+## 8. Operational caution standard
+
+Before any demo or deploy:
+
+- verify the environment being targeted;
+- verify `VITE_API_BASE` and Firebase context;
+- verify whether the audience expects local, demo, or production behavior;
+- verify whether public/moderation boundaries are part of the presentation.
+
+## 9. Handoff quality standard
+
+A change is not truly complete if the next contributor cannot:
+
+- run it locally;
+- understand the role model;
+- repeat the smoke test;
+- locate the relevant docs.
+
+## Related pages
+
+- [[Developer Setup & Project Conventions]]
+- [[Demo Scripts]]
+- [[Deployment Guide]]
+- [[Wiki Editing & File Naming Notes]]
