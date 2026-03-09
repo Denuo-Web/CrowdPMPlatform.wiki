@@ -1,6 +1,6 @@
 # Navigation
 
-### [User Guide PDF](https://github.com/dcc0c552-5836-4d24-8108-0c750e41f0f6)
+### [User Guide PDF](blob:https://github.com/dcc0c552-5836-4d24-8108-0c750e41f0f6)
 
 ## Start Here
 - [Home](<Home>)
