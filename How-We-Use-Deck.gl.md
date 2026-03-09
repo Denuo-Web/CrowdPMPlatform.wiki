@@ -1,92 +1,104 @@
-The map and ball code mostly in two files
+Owner(s): CrowdPM team | Last updated: 2026-03-08 | Status: Updated draft
 
-## MapPage.tsx
+# How We Use Deck.gl
 
-This is a container page that handles all data fetching and state management. It never renders a ball itself — it transforms raw API data into a simple MeasurementPoint[] array and hands it to Map3D.
+## Purpose
 
-The flow is:
+This page explains the role of deck.gl in the current CrowdPM frontend and how it fits with Google Maps.
 
-1. **Batch list** — fetched via React Query listBatches() → populates the <select> dropdown
-1. **Batch detail** — when a batch is selected, a second query fetchBatchDetail() fetches the individual measurement points
-1. **Data transformation** — pointsToMeasurementRecords() normalizes API points into MeasurementRecord[], then the data useMemo at MapPage.tsx:475] strips them down to the shape Map3D expects: { lat, lon, timestamp, value, precision, altitude }
-1. **Selection state** — selectedIndex (driven by the slider and indexOverride tells Map3D which single point to highlight as "the ball"
+## Why deck.gl is in the stack
 
+CrowdPM is not only a table or dashboard application. The project needs to present spatial and time-oriented PM2.5 data in a way that is visually interpretable.
 
-## Map3d.tsx — The rendering engine
-This component owns the Google Map instance and uses deck.gl @deck.gl/google-maps to overlay WebGL layers on top of it. The critical function is createLayers. 
+Deck.gl is used because it provides:
 
-## How the Ball Gets Rendered
+- GPU-accelerated rendering for map overlays;
+- a clean model for plotting spatial data on top of a basemap;
+- a good fit for route/path and point-style time-aware visualization;
+- a natural companion to the Google Maps WebGL overlay workflow used by the frontend.
 
-```typescript
-// ── createLayers ─────────────────────────────────────────────────────
-// Builds the deck.gl Layer[] that gets overlaid on the Google Map.
-// Called on every data or selection change via syncOverlay().
-// Returns two layers: a PathLayer (the breadcrumb trail) and a
-// SimpleMeshLayer (the colored sphere / "ball").
-function createLayers(
-  series: MeasurementPoint[],
-  selectedIndex: number,
-  onSelectIndex: ((index: number) => void) | undefined,
-  sphereGeometry: SphereGeometry
-): Layer[] {
-  if (!series.length) return [];
+## Current frontend role of deck.gl
 
-  // ── 1. Compute value range for color mapping ──────────────────────
-  // Scans the full series to find min/max PM2.5 values.
-  // These bounds feed into interpolateColor() so the ball's color
-  // reflects where its value falls on a green-to-red gradient.
-  let min = Infinity;
-  let max = -Infinity;
-  for (const point of series) {
-    if (point.value < min) min = point.value;
-    if (point.value > max) max = point.value;
-  }
-  const [scaledMin, scaledMax] = ensureRange(min, max);
+In the current repository-aligned design, deck.gl is part of the map visualization layer that sits on top of Google Maps.
 
-  // ── 2. Build the breadcrumb path ─────────────────────────────────
-  // Flattens every point into [lon, lat, 0] for the PathLayer.
-  // This draws the blue connecting line between all measurement
-  // locations on the map.
-  const pathPoints = series.map((point) => [point.lon, point.lat, 0]);
-  const selected = series[selectedIndex] ?? series[series.length - 1];
+The map experience is intended to support:
 
-  const pathLayer = new PathLayer<PathDatum>({ /* ... */ });
+- rendering processed PM2.5 spatial data;
+- path/route-oriented visual feedback for ingested data;
+- time-based playback behavior;
+- click or inspect flows tied to rendered map entities.
 
-  // ── 3. The ball: a SimpleMeshLayer with a SphereGeometry ─────────
-  // Only ONE sphere is rendered at a time — the currently selected
-  // measurement point. The sphere's mesh is a pre-allocated
-  // SphereGeometry(radius=1) that gets scaled per-point.
-  //
-  // Key accessors:
-  //   getPosition → places the sphere at [lon, lat, altitude]
-  //   getColor    → green-to-red gradient based on PM2.5 value
-  //   getScale    → sphere radius derived from GPS precision field;
-  //                 larger precision = bigger sphere (more uncertainty)
-  //   pickable    → true, so deck.gl hit-tests clicks against it
-  //   onClick     → forwards the clicked point's index back to
-  //                 MapPage via onSelectIndex (currently only fires
-  //                 for the single visible sphere)
-  const sphereLayer = new SimpleMeshLayer<MeasurementPoint & { index: number }>({
-    id: "measurement-sphere",
-    data: selected ? [{ ...selected, index: selectedIndex }] : [],
-    mesh: sphereGeometry,
-    getPosition: (d) => [d.lon, d.lat, (d.altitude ?? 0)],
-    getColor: (d) => {
-      const base = interpolateColor(d.value, scaledMin, scaledMax);
-      return [...base, 220] as [number, number, number, number];
-    },
-    getScale: (d) => {
-      const radiusMeters = Math.max(0.5, (d.precision ?? 20) / 2);
-      return [radiusMeters, radiusMeters, radiusMeters];
-    },
-    pickable: true,
-    onClick: (info) => {
-      const index = info.object?.index;
-      if (typeof index === "number" && onSelectIndex) onSelectIndex(index);
-    }
-  });
+## What the smoke test demonstrates
 
-  return [pathLayer, sphereLayer];
-}
+The documented local smoke test gives the clearest example of deck.gl’s role:
+
+- a seeded device path is generated;
+- the map auto-selects the device;
+- the path is drawn;
+- a timeline slider advances a single sphere along the route;
+- rendered state reflects sample GPS accuracy and altitude values.
+
+This is important because it shows deck.gl is not a decorative dependency. It is part of the core demonstration of the platform’s value.
+
+## Architectural position
+
+```mermaid
+flowchart LR
+    DB[Processed measurement + batch data] --> API[API / query layer]
+    API --> FE[React frontend]
+    FE --> GM[Google Maps basemap]
+    FE --> DGL[deck.gl overlay]
+    DGL --> USER[Interactive spatial inspection]
 ```
 
+## Why Google Maps + deck.gl together
+
+Google Maps provides:
+
+- familiar basemap context;
+- hosted map primitives and styles;
+- vector map support required by the current WebGL-oriented setup.
+
+Deck.gl provides:
+
+- flexible high-performance overlay rendering;
+- spatial layer composition;
+- visualization structures better suited to the application than basic map markers alone.
+
+## Practical design constraints
+
+### Accurate frontend env configuration matters
+
+Deck.gl usage depends on the frontend environment being configured correctly, especially:
+
+- `VITE_GOOGLE_MAPS_API_KEY`
+- `VITE_GOOGLE_MAP_ID`
+- `VITE_API_BASE`
+
+### The map depends on processed data, not raw blobs directly
+
+Deck.gl does not read raw ingest files from Cloud Storage. It depends on data that has already moved through the processing/query layer.
+
+### Time-aware behavior is part of the UX contract
+
+Because the current demo flow highlights a path and moving playback state, any major deck.gl refactor should preserve the time-oriented narrative unless intentionally redesigned.
+
+## Documentation implications
+
+When deck.gl usage changes materially, the following pages should be reviewed together:
+
+- [[Home]]
+- [[Requirements & Scope]]
+- [[System Design (with diagrams)]]
+- [[Demo Scripts]]
+
+## Future enhancement directions
+
+Potential future improvements could include:
+
+- richer layer controls or legends;
+- better filtering controls for device/time windows;
+- stronger moderation/public visualization cues;
+- improved storytelling or playback UX.
+
+These should be documented only when implemented, not pre-claimed.
