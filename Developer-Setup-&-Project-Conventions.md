@@ -1,4 +1,4 @@
-Owner(s): CrowdPM team | Last updated: 2026-03-08 | Status: Updated draft
+Owner(s): CrowdPM team | Last updated: 2026-03-08 | Status: Production
 
 # Developer Setup & Project Conventions
 
